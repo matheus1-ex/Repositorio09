@@ -5,3 +5,6 @@ print(a ** c / b)
 print(b ** c // a)
 
 print("Meu nome é Julio")
+
+
+#Salve seres Humanos, aqui quem fala...
